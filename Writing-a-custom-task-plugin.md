@@ -7,18 +7,16 @@ namespace Bau.Greeter
 {
     using ScriptCs.Contracts;
 
-    // first, some boiler plate to allow scriptcs to bootstrap the plugin
-    public class Pack : ScriptPack<BauGreeter>
+    // first, the custom task itself
+    public class GreeterTask : Task
     {
-        public override void Initialize(IScriptPackSession session)
-        {
-            session.ImportNamespace(this.GetType().Namespace);
-            this.Context = new BauGreeter();
-        }
-    }
+        public string Greeting { get; set; }
 
-    public class BauGreeter : IScriptPackContext
-    {
+        public override void Execute()
+        {
+            base.Execute();
+            System.Console.WriteLine(this.Greeting);
+        }
     }
 
     // next, an extension method for IBauPack which gives access to our custom task
@@ -30,16 +28,18 @@ namespace Bau.Greeter
         }
     }
 
-    // lastly, the custom task itself
-    public class GreeterTask : Task
+    // lastly, some boiler plate to allow scriptcs to bootstrap the plugin
+    public class Pack : ScriptPack<BauGreeter>
     {
-        public string Greeting { get; set; }
-
-        public override void Execute()
+        public override void Initialize(IScriptPackSession session)
         {
-            base.Execute();
-            System.Console.WriteLine(this.Greeting);
+            session.ImportNamespace(this.GetType().Namespace);
+            this.Context = new BauGreeter();
         }
+    }
+
+    public class BauGreeter : IScriptPackContext
+    {
     }
 }
 ```
