@@ -1,6 +1,6 @@
 Modularity is a fundamental aspect of the design of Bau. The core Bau library is as small as possible. It's plugins that add colour to the show.
 
-The following example is pretty much the simplest task plugin you could write.
+The following example is pretty much the simplest custom task plugin you could write.
 ### Bau.Greeter Plugin
 ```C#
 namespace Bau.Greeter
