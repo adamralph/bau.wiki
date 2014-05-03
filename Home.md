@@ -10,5 +10,6 @@ Bau itself is a small core package which simply allows the definition of tasks (
 
 Custom tasks are provided by [[Plugins]].
 
+* [[Quickstart]]
 * [[Documentation]]
 * [[Plugins]]
