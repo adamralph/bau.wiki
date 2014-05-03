@@ -1,1 +1,1 @@
-* [[Writing a custom plugin]]
+* [[Writing a task plugin]]
