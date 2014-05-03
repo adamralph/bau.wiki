@@ -16,3 +16,4 @@ Custom tasks are provided by [[plugins]].
 * [[Documentation]]
 * [[Plugins]]
 * [Samples](https://github.com/bau-build/bau/tree/dev/src/samples)
+* [[Contributors]]
