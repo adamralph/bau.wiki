@@ -1,49 +1,52 @@
 Modularity is a fundamental aspect of the design of Bau. The core Bau library is as small as possible. It's plugins that add colour to the show.
 
+### HelloWorld
 The following example is pretty much the simplest task plugin you could write.
-### Bau.Greeter Task Plugin
+##### Plugin
 ```C#
-namespace Bau.Greeter
+public class HelloWorld : Bau.Task
 {
-    using ScriptCs.Contracts;
+    protected override void OnActionsExecuted()
+    {
+        System.Console.WriteLine("Hello world!");
+    }
+}
+```
+##### Usage
+```C#
+// baufile.csx
+Require<BauPack>().Task<HelloWorld>().Execute();
+```
+Execute `scriptcs baufile.csx`.
 
-    // first, the custom task itself
-    public class GreeterTask : Task
+### Greeter
+Here's a *slightly* more advanced example which has properties which can be set in the `Action` defined in the `Do()` for the task, and an extension method `Greeter()` providing direct access to the plugin without having to use the generic syntax `Task<Greeter>()`.
+##### Plugin
+```C#
+namespace BauGreeter
+{
+    using Bau;
+
+    public class Greeter : Task
     {
         public string Greeting { get; set; }
 
-        public override void Execute()
+        protected override void OnActionsExecuted()
         {
-            base.Execute();
             System.Console.WriteLine(this.Greeting);
         }
     }
 
-    // next, an extension method for IBauPack which gives access to our custom task
     public static class Plugin
     {
-        public static IBauPack<GreeterTask> Greeter(this IBauPack bau, string name = BauPack.DefaultTask)
+        public static IBauPack<Greeter> Greeter(this IBauPack bau, string name = BauPack.DefaultTask)
         {
-            return new BauPack<GreeterTask>(bau, name);
+            return new BauPack<Greeter>(bau, name);
         }
-    }
-
-    // lastly, some boiler plate to allow scriptcs to bootstrap the plugin
-    public class Pack : ScriptPack<BauGreeter>
-    {
-        public override void Initialize(IScriptPackSession session)
-        {
-            session.ImportNamespace(this.GetType().Namespace);
-            this.Context = new BauGreeter();
-        }
-    }
-
-    public class BauGreeter : IScriptPackContext
-    {
     }
 }
 ```
-### Usage
+##### Usage
 ```C#
 // baufile.csx
 Require<BauPack>().Greeter().Do(g => g.Greeting = "Hello world!").Execute();
