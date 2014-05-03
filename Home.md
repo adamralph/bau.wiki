@@ -9,3 +9,6 @@ Bau is a C# task runner. It's built as a [scriptcs](http://scriptcs.net/) [scrip
 Bau itself is a small core package which simply allows the definition of tasks (wrappers around `System.Action`), dependencies between tasks and the execution of those tasks.
 
 Custom tasks are provided by [[Plugins]].
+
+* [[Documentation]]
+* [[Plugins]]
