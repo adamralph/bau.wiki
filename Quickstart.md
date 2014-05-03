@@ -8,3 +8,5 @@
 * `Require<BauPack>().Do(() => Console.WriteLine("Hello World!")).Execute();`
 * Ctrl+Z, Enter
 * `scriptcs baufile.csx`
+
+For more information, see the [[Documentation]] and [Samples](https://github.com/bau-build/bau/tree/dev/src/samples).
