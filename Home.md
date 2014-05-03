@@ -1,5 +1,7 @@
 ![Bau](https://raw.githubusercontent.com/bau-build/bau/dev/assets/bau.128.png)
 
+**Note: Bau is currently in an early alpha stage and breaking changes may be introduced at any time.**
+
 ### TL;DR
 [[Quickstart]]
 
