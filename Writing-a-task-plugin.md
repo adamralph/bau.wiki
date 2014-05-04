@@ -1,5 +1,7 @@
 Modularity is a fundamental aspect of the design of Bau. The core Bau library is as small as possible. It's plugins that add colour to the show.
 
+A Bau plugin is a scriptcs script pack, which currently needs to be compiled as DLL, e.g. using Visual Studio. In a future release of scriptcs, it will possible to write script packs as scripts (.csx files). After you have compiled your plugin into a DLL, you can either package it as a NuGet package, push it the NuGet gallery and install it next to your baufile using `scriptcs -install`, or you can just copy the DLL to the a `/bin` folder next to your baufile.
+
 ### HelloWorld
 The following example is pretty much the simplest task plugin you could write.
 ##### Plugin
