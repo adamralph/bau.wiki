@@ -6,7 +6,7 @@ A Bau plugin is a scriptcs script pack, which currently needs to be compiled as 
 The following example is pretty much the simplest task plugin you could write.
 ##### Plugin
 ```C#
-public class HelloWorld : Bau.Task
+public class HelloWorld : BauCore.Task
 {
     protected override void OnActionsExecuted()
     {
@@ -17,7 +17,7 @@ public class HelloWorld : Bau.Task
 ##### Usage
 ```C#
 // baufile.csx
-Require<BauPack>().Task<HelloWorld>().Execute();
+Require<Bau>().Task<HelloWorld>().Execute();
 ```
 Execute `scriptcs baufile.csx`.
 
@@ -27,7 +27,7 @@ Here's a *slightly* more advanced example which has properties which can be set 
 ```C#
 namespace BauGreeter
 {
-    using Bau;
+    using BauCore;
 
     public class Greeter : Task
     {
@@ -41,9 +41,9 @@ namespace BauGreeter
 
     public static class Plugin
     {
-        public static IBauPack<Greeter> Greeter(this IBauPack bau, string name = BauPack.DefaultTask)
+        public static IBau<Greeter> Greeter(this IBau bau, string name = Bau.DefaultTask)
         {
-            return new BauPack<Greeter>(bau, name);
+            return new Bau<Greeter>(bau, name);
         }
     }
 }
@@ -51,6 +51,6 @@ namespace BauGreeter
 ##### Usage
 ```C#
 // baufile.csx
-Require<BauPack>().Greeter().Do(g => g.Greeting = "Hello world!").Execute();
+Require<Bau>().Greeter().Do(g => g.Greeting = "Hello world!").Execute();
 ```
 Execute `scriptcs baufile.csx`.
