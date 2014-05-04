@@ -9,7 +9,7 @@
 Require<Bau>()
     .DependsOn("groom_myself", "walk_dog")
 .Task("turn_off_alarm")
-    .Do(() => Console.WriteLine("Turned off alarm. Would have liked 5 more minutes, though."))
+    .Do(() => Console.WriteLine("Turned off alarm. Would've liked 5 more minutes though."))
 .Task("make_coffee")
     .DependsOn("turn_off_alarm")
     .Do(() => Console.WriteLine("Made coffee."))
