@@ -5,6 +5,6 @@
   * [[Defining tasks]]
   * [[Writing a task plugin]]
 * [[Plugins]]
-* [[Community]]
 * [[Contributing]]
   * [[Issue labels]]
+* [[Community]]
