@@ -1,4 +1,4 @@
-Anyone can raise an issue.
+Anyone can raise an [issue](https://github.com/bau-build/bau/issues).
 
 After an issue is raised, it will be labelled by a [committer](http://oss-watch.ac.uk/resources/benevolentdictatorgovernancemodel#committers). The labels for a given issue may change during its lifetime as deeper insight is gained.
 
