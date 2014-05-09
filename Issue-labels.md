@@ -23,7 +23,7 @@ These are descriptive labels which help to manage the list of issues. If you fee
 * **wontfix** - the issue has been recognised but the [committers](http://oss-watch.ac.uk/resources/benevolentdictatorgovernancemodel#committers) have decided that it will not be resolved
 
 ### Workflow
-The labels **{number} - Description**, e.g. **0 - Backlog**, are used by [[Huboard]] to manage the workflow of issues. Each label corresponds to a column in Huboard. The numeric prefixes determine the column order.
+The labels **{number} - Description**, e.g. **0 - Backlog**, are used by [Huboard](https://huboard.com/bau-build/bau) to manage the workflow of issues. Each label corresponds to a column in Huboard. The numeric prefixes determine the column order.
 
 * **0 - Backlog** - the issue cannot be resolved yet either because it requires further discussion or spiking, is dependent on another unresolved issue or any other reason
 * **1 - Ready** - the issue is ready to be worked on and anyone can indicate their intention to work on it
