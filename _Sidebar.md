@@ -5,6 +5,6 @@
   * [[Defining tasks]]
   * [[Writing a task plugin]]
 * [[Plugins]]
-* [[Contributing]]
+* [Contributing](https://github.com/bau-build/bau/blob/dev/CONTRIBUTING.md)
   * [[Issue labels]]
 * [[Community]]
