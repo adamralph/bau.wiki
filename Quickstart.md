@@ -1,4 +1,5 @@
 ### Windows
+*Assumes you have installed [scriptcs](http://chocolatey.org/packages/ScriptCs)*
 * Win+R
 * `cmd`
 * `mkdir hello`
