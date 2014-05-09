@@ -1,0 +1,8 @@
+* [[Home]]
+* [[Quickstart]]
+* [[Documentation]]
+  * [[Command line reference]]
+  * [[Defining tasks]]
+  * [[Writing a task plugin]]
+* [[Plugins]]
+* [[Community]]
