@@ -7,4 +7,4 @@
 * [[Plugins]]
 * [[Community]]
 * [[Contributing]]
-  * [[Issues]]
+  * [[Issue labels]]
