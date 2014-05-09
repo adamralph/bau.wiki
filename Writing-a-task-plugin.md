@@ -19,16 +19,15 @@ public class HelloWorld : BauCore.Task
 ```
 ##### Usage
 ```C#
-// baufile.csx
 Require<Bau>().Task<HelloWorld>().Execute();
 ```
-Execute `scriptcs baufile.csx`.
 
 ### Greeter
 Here's a *slightly* more advanced example which has:
 
 * a property which can be set in the `Action` defined in `Do()` when defining a task
 * an extension method `Greeter()` providing direct access to the plugin without having to use the generic syntax `Task<Greeter>()`
+
 ##### Plugin
 ```C#
 namespace BauGreeter
@@ -56,7 +55,6 @@ namespace BauGreeter
 ```
 ##### Usage
 ```C#
-// baufile.csx
 Require<Bau>().Greeter().Do(g => g.Greeting = "Hello world!").Execute();
 ```
-Execute `scriptcs baufile.csx`.
+
