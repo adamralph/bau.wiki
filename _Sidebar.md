@@ -6,3 +6,5 @@
   * [[Writing a task plugin]]
 * [[Plugins]]
 * [[Community]]
+* [[Contributing]]
+  * [[Issues]]
