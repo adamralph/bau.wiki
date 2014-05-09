@@ -2,9 +2,9 @@ Anyone can raise an [issue](https://github.com/bau-build/bau/issues).
 
 After an issue is raised, it will be labelled by a [committer](http://oss-watch.ac.uk/resources/benevolentdictatorgovernancemodel#committers). The labels for a given issue may change during its lifetime as deeper insight is gained.
 
-### General
+### Descriptive
 
-These are descriptive labels which help to manage the list of issues. If you feel an issue is incorrectly labelled please bring this to the attention of the [committers](http://oss-watch.ac.uk/resources/benevolentdictatorgovernancemodel#committers) by adding a comment to the issue.
+These labels help to manage the list of issues. If you feel an issue is incorrectly labelled please bring this to the attention of the [committers](http://oss-watch.ac.uk/resources/benevolentdictatorgovernancemodel#committers) by adding a comment to the issue.
 
 * **breaking** - a breaking change which requires a major version bump - see [SemVer](http://semver.org/)
 * **bug** - a fault in the implementation of a current feature
