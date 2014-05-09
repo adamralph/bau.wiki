@@ -6,7 +6,7 @@ A Bau plugin is a scriptcs script pack, which currently needs to be compiled as 
 2. just copy the DLL to a `/bin` folder next to your baufile
 
 ### HelloWorld
-The following example is pretty much the simplest task plugin you could write.
+The following example is close to the simplest task plugin you could write.
 ##### Plugin
 ```C#
 public class HelloWorld : BauCore.Task
