@@ -4,6 +4,7 @@ Bau uses the [Benevolent Dictator Governance Model](http://oss-watch.ac.uk/resou
 
 * [Matthew Strawbridge](https://github.com/pxc)
 * [Ben Hyrman](https://github.com/hyrmn)
+* [Tomek Wiernik](https://github.com/twiernik)
 
 ## Committers
 
