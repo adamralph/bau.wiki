@@ -1,5 +1,6 @@
 ```C#
-Require<Bau>().DependsOn("groom_myself", "walk_dog")
+Require<Bau>()
+    .DependsOn("groom_myself", "walk_dog")
 
 .Task("turn_off_alarm")
     .Do(() => Console.WriteLine("Turned off alarm. So tempted to snooze..."))
