@@ -1,21 +1,22 @@
 ```C#
 Require<Bau>().DependsOn("groom_myself", "walk_dog")
 
-.Task("turn_off_alarm").Do(() =>
-    Console.WriteLine("Turned off alarm. So tempted to snooze..."))
+.Task("turn_off_alarm")
+    .Do(() => Console.WriteLine("Turned off alarm. So tempted to snooze..."))
 
-.Task("make_coffee").DependsOn("turn_off_alarm").Do(() =>
-    Console.WriteLine("Made coffee."))
+.Task("make_coffee").DependsOn("turn_off_alarm")
+    .Do(() => Console.WriteLine("Made coffee."))
 
-.Task("groom_myself").DependsOn("make_coffee").Do(() =>
-{
-    Console.WriteLine("Brushed teeth.");
-    Console.WriteLine("Showered.");
-    Console.WriteLine("Shaved.");
-})
+.Task("groom_myself").DependsOn("make_coffee")
+    .Do(() =>
+    {
+        Console.WriteLine("Brushed teeth.");
+        Console.WriteLine("Showered.");
+        Console.WriteLine("Shaved.");
+    })
 
-.Task("walk_dog").DependsOn("make_coffee").Do(() =>
-    Console.WriteLine("Walked the dog."))
+.Task("walk_dog").DependsOn("make_coffee")
+    .Do(() => Console.WriteLine("Walked the dog."))
 
 .Execute();
 ```
