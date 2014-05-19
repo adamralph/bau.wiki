@@ -6,7 +6,7 @@
 * `cd hello`
 * `scriptcs -install bau -pre`
 * `copy con baufile.csx`
-* `Require<Bau>().Do(() => Console.WriteLine("Hello World!")).Execute();`
+* `Require<Bau>().Do(() => Console.WriteLine("Hello World!")).Run();`
 * <kbd>Ctrl</kbd>+<kbd>Z</kbd>
 * <kbd>Enter</kbd>
 * `scriptcs baufile.csx`
