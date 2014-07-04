@@ -46,7 +46,8 @@ namespace BauGreeter
 
     public static class Plugin
     {
-        public static IBau<Greet> Greet(this IBau bau, string name = Bau.DefaultTask)
+        public static IBau<Greet> Greet(
+            this IBau bau, string name = Bau.DefaultTask)
         {
             return new Bau<Greet>(bau, name);
         }
