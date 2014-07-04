@@ -22,11 +22,11 @@ public class HelloWorld : BauCore.Task
 Require<Bau>().Task<HelloWorld>().Execute();
 ```
 
-### Greeter
+### Greet
 Here's a *slightly* more advanced example which has:
 
-* a property which can be set in the `Action` defined in `Do()` when defining a task
-* an extension method `Greeter()` providing direct access to the plugin without having to use the generic syntax `Task<Greeter>()`
+* a property `Greeting` which can be set in the `Action` defined in `Do()` when defining a task
+* an extension method `Greet()` providing direct access to the plugin without having to use the generic syntax `Task<Greet>()`
 
 ##### Plugin
 ```C#
@@ -34,7 +34,7 @@ namespace BauGreeter
 {
     using BauCore;
 
-    public class Greeter : Task
+    public class Greet : Task
     {
         public string Greeting { get; set; }
 
@@ -46,15 +46,15 @@ namespace BauGreeter
 
     public static class Plugin
     {
-        public static IBau<Greeter> Greeter(this IBau bau, string name = Bau.DefaultTask)
+        public static IBau<Greet> Greet(this IBau bau, string name = Bau.DefaultTask)
         {
-            return new Bau<Greeter>(bau, name);
+            return new Bau<Greet>(bau, name);
         }
     }
 }
 ```
 ##### Usage
 ```C#
-Require<Bau>().Greeter().Do(g => g.Greeting = "Hello world!").Execute();
+Require<Bau>().Greet().Do(g => g.Greeting = "Hello world!").Execute();
 ```
 
