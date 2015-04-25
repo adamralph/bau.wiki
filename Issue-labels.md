@@ -34,5 +34,3 @@ The labels **{number} - Description**, e.g. **0 - Backlog**, are used by [Huboar
 * **6 - Documented** - the feature has been documented (skipped for non-features)
 * **6 - Released** - the feature has been released in a stable version (skipped for non-features)
 * **8 - Done** - the issue has been resolved and no further work is required
-
-Related - [[Community]]
