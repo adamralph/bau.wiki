@@ -32,6 +32,7 @@ The labels **{number} - Description**, e.g. **0 - Backlog**, are used by [Huboar
 * **4 - Alpha** - the feature has been released in an alpha version (can be skipped) (skipped for non-features)
 * **5 - Beta** - the feature has been released in a beta version (can be skipped) (skipped for non-features)
 * **6 - Documented** - the feature has been documented (skipped for non-features)
-* **7 - Done** - the feature has been released in a stable version or the non-feature has been resolved
+* **6 - Released** - the feature has been released in a stable version (skipped for non-features)
+* **8 - Done** - the issue has been resolved and no further work is required
 
 Related - [[Community]]
