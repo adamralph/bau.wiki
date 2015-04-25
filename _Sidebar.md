@@ -7,4 +7,3 @@
 * [[Plugins]]
 * [Contributing](https://github.com/bau-build/bau/blob/dev/CONTRIBUTING.md)
   * [[Issue labels]]
-* [[Community]]
